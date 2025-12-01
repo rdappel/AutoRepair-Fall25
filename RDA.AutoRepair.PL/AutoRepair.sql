@@ -1,0 +1,19 @@
+﻿
+DROP TABLE IF EXISTS customers;
+CREATE TABLE customers
+(
+	ID INT IDENTITY(1,1) PRIMARY KEY,
+	FirstName VARCHAR(32),
+	LastName VARCHAR(32), 
+	PhoneNumber VARCHAR(16)
+);
+
+
+DROP TABLE IF EXISTS cars;
+CREATE TABLE cars
+(
+	ID INT IDENTITY(1,1) PRIMARY KEY,
+	Make VARCHAR(32),
+	Model VARCHAR(32),
+	Year INT
+);
